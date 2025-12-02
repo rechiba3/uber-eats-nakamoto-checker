@@ -1,0 +1,19 @@
+{
+  "name": "uber-eats-checker",
+  "version": "1.0.0",
+  "description": "LIFULL HOME'S物件のUber Eats配達可能性チェッカー",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cheerio": "^1.0.0-rc.12",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5"
+  },
+  "keywords": ["uber-eats", "lifull", "delivery"],
+  "author": "",
+  "license": "MIT"
+}

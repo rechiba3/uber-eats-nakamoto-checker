@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uber Eats 配達可能性チェッカー</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>「この家は北極ラーメンがウーバーできる？」<br>蒙古タンメン中本が食べられるUber Eats配達可能性チェッカー</h1>
+        <p>LIFULL HOME'Sの物件URLを入力して、蒙古タンメン中本がUber Eatsで配達可能かをチェック！</p>
+        
+        <form id="checkForm">
+            <input 
+                type="url" 
+                id="urlInput" 
+                placeholder="https://www.homes.co.jp/..." 
+                required
+            >
+            <button type="submit">チェック</button>
+        </form>
+        
+        <div id="loading" class="hidden">チェック中...</div>
+        
+        <div id="result" class="hidden">
+            <h3>結果</h3>
+            <div id="address"></div>
+            <div id="deliveryStatus"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
